@@ -19,6 +19,7 @@ import Effectful.Concurrent qualified as CC
 import Effectful.Concurrent.Async qualified as Async
 import Effectful.Exception qualified as Ex
 import Effectful.FileSystem.FileReader.Static qualified as FR
+import Effectful.FileSystem.Handle qualified as H
 import Effectful.FileSystem.HandleReader.Static qualified as HR
 import Effectful.FileSystem.HandleWriter.Dynamic qualified as HW
 import Effectful.FileSystem.PathReader.Dynamic qualified as PR
@@ -316,20 +317,20 @@ withHiddenInput m = Ex.bracket hideInput unhideInput (const m)
     -- - https://stackoverflow.com/questions/15848975/preventing-input-characters-appearing-in-terminal
     -- - https://hackage.haskell.org/package/echo
     hideInput = do
-      buffMode <- HR.hGetBuffering IO.stdin
-      echoMode <- HR.hGetEcho IO.stdin
-      HW.hSetBuffering IO.stdin HW.NoBuffering
+      buffMode <- HR.hGetBuffering H.stdin
+      echoMode <- HR.hGetEcho H.stdin
+      HW.hSetBuffering H.stdin HW.NoBuffering
 
       -- Needed in case another command runs this and tries to read the output.
       -- HW.hSetBuffering IO.stderr IO.LineBuffering
-      HW.hSetBuffering IO.stdout IO.LineBuffering
+      HW.hSetBuffering H.stdout IO.LineBuffering
 
-      HW.hSetEcho IO.stdin False
+      HW.hSetEcho H.stdin False
       pure (buffMode, echoMode)
 
     unhideInput (buffMode, echoMode) = do
-      HW.hSetBuffering IO.stdin buffMode
-      HW.hSetEcho IO.stdin echoMode
+      HW.hSetBuffering H.stdin buffMode
+      HW.hSetEcho H.stdin echoMode
 
 drainStdinLoop ::
   forall es void.
@@ -349,13 +350,13 @@ drainStdin :: (HasCallStack, HandleReader :> es) => Eff es ()
 drainStdin =
   void
     $ Ex.Utils.trySync
-    $ HR.hIsClosed IO.stdin
+    $ HR.hIsClosed H.stdin
     >>= \case
       True -> pure ()
       False ->
-        HR.hIsReadable IO.stdin >>= \case
+        HR.hIsReadable H.stdin >>= \case
           False -> pure ()
-          True -> void $ HR.hGetNonBlocking IO.stdin 1_000
+          True -> void $ HR.hGetNonBlocking H.stdin 1_000
 
 getXdgConfig :: (HasCallStack, PathReader :> es) => Eff es OsPath
 getXdgConfig = PR.getXdgConfig [osp|git-search|]

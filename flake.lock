@@ -1,0 +1,257 @@
+{
+  "nodes": {
+    "algebra-simple": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nix-hs-utils": [
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796250066,
+        "narHash": "sha256-jeOS0UpeOepd3VWZ6B12bo2fYSYMMU7jGpjL1OkBuCY=",
+        "owner": "tbidne",
+        "repo": "algebra-simple",
+        "rev": "3f797d07e724f9e1f56a8149291ec19355a29408",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tbidne",
+        "repo": "algebra-simple",
+        "type": "github"
+      }
+    },
+    "bounds": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nix-hs-utils": [
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796436789,
+        "narHash": "sha256-I5PfY5zybmInFhDyfzfFA8aEQlUltpLtAKdrGLhNgUY=",
+        "owner": "tbidne",
+        "repo": "bounds",
+        "rev": "b8452a778cc438cc1de8e07a564e29cacaa333bd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tbidne",
+        "repo": "bounds",
+        "type": "github"
+      }
+    },
+    "effectful-libs": {
+      "inputs": {
+        "algebra-simple": [
+          "algebra-simple"
+        ],
+        "bounds": [
+          "bounds"
+        ],
+        "exception-utils": [
+          "exception-utils"
+        ],
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "fs-utils": [
+          "fs-utils"
+        ],
+        "nix-hs-utils": [
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796466956,
+        "narHash": "sha256-FJoBuC1ryuUf/40Az2PGGJdd1MbLoypHkA1ZQc+k2QY=",
+        "owner": "tbidne",
+        "repo": "effectful-libs",
+        "rev": "538838193c71396c67512a87fa8b873ce3931276",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tbidne",
+        "repo": "effectful-libs",
+        "type": "github"
+      }
+    },
+    "exception-utils": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nix-hs-utils": [
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796439420,
+        "narHash": "sha256-jXLxby4entAecID7e7Iv+ZxiTtPTaZY1BGw4E4TQ1KQ=",
+        "owner": "tbidne",
+        "repo": "exception-utils",
+        "rev": "1951ca0dc52d8cd2105ed36a427995cfe3243a7c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tbidne",
+        "repo": "exception-utils",
+        "type": "github"
+      }
+    },
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "fs-utils": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nix-hs-utils": [
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796443109,
+        "narHash": "sha256-DBFV6Jh2IlODQEYtzHXNS2zavJljWLLQxMdICegNzNA=",
+        "owner": "tbidne",
+        "repo": "fs-utils",
+        "rev": "1d5e8a0686f800cd3e027c8892f3f7c8218d72b8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tbidne",
+        "repo": "fs-utils",
+        "type": "github"
+      }
+    },
+    "nix-hs-utils": {
+      "locked": {
+        "lastModified": 1796440343,
+        "narHash": "sha256-f4uZwFqHhL0DGgSaeoTgSP0dp3azxDBYc9WbKVOUf1s=",
+        "owner": "tbidne",
+        "repo": "nix-hs-utils",
+        "rev": "527a7d7f585246e8f9ab86a0c1c9d6ca30f89dcb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tbidne",
+        "repo": "nix-hs-utils",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1795928076,
+        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "relative-time": {
+      "inputs": {
+        "algebra-simple": [
+          "algebra-simple"
+        ],
+        "bounds": [
+          "bounds"
+        ],
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nix-hs-utils": [
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796463950,
+        "narHash": "sha256-aedEL1RN0M3dRRHMS4F0MMol4PEnfdHhb+R95x0nx2g=",
+        "owner": "tbidne",
+        "repo": "relative-time",
+        "rev": "3b075bad3d8d2ab3dab3a7dde1050a96a098720d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tbidne",
+        "repo": "relative-time",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "algebra-simple": "algebra-simple",
+        "bounds": "bounds",
+        "effectful-libs": "effectful-libs",
+        "exception-utils": "exception-utils",
+        "flake-parts": "flake-parts",
+        "fs-utils": "fs-utils",
+        "nix-hs-utils": "nix-hs-utils",
+        "nixpkgs": "nixpkgs",
+        "relative-time": "relative-time"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

@@ -4,7 +4,7 @@ version:            0.1
 license:            MIT
 license-file:       LICENSE
 tested-with:        GHC ==9.10 || ==9.12 || ==9.14
-copyright:          2026 Thomas Bidne
+copyright:          2026-2027 Thomas Bidne
 author:             Thomas Bidne
 maintainer:         tbidne@protonmail.com
 homepage:           https://github.com/tbidne/git-search/
